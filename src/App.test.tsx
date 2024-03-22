@@ -1,5 +1,5 @@
 import App from './App'
-import { render, screen, userEvent } from './utils/test-utils'
+import { render } from './utils/test-utils'
 import { describe, it, expect } from 'vitest';
 
 describe('something truthy and falsy', () => {
@@ -14,6 +14,6 @@ describe('something truthy and falsy', () => {
 
 describe('render App', () => {
   it('renders app component', () => {
-    render(<App/>);
+    return render(<App />);
   })
 })
